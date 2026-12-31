@@ -4,7 +4,7 @@
 I'm a Computer Science student at Al-Azhar University, passionate about Data Engineering, building data-driven solutions, and exploring Machine Learning. I also have experience working with Flutter and developing mobile applications.
 ---
 ### 👨‍💻 About Me
-- 🎓 Computer Science Student at Al-Azhar University.
+- 🎓 Computer Science (CS Dept.) — Faculty of Computers and Artificial Intelligence .
 - 📊 Interested in Data Engineering and Data Analytics.
 - 🐍 Learning Python and Machine Learning.
 - 📱 Working with Flutter and Dart.
